@@ -1,0 +1,5 @@
+SDL
+*x64
+.vs
+ROICPP/Flecs
+*.vcxproj.user 

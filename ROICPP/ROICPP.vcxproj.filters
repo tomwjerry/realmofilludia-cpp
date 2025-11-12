@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Engine">
+      <UniqueIdentifier>{ffdeeb40-4a6e-46c1-b8b6-cead1f97629d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="World">
+      <UniqueIdentifier>{2a37e159-a95d-4970-afd6-ed921b7b9d3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game">
+      <UniqueIdentifier>{1eb63885-2223-48c5-b1fc-197af319cde4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\Renderer">
+      <UniqueIdentifier>{5c2c0eac-089f-441b-8612-d7dba007795c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="World\Components">
+      <UniqueIdentifier>{fb1c4ed9-0223-40f5-91c4-434d50f73e2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="World\Components\EngineComponents">
+      <UniqueIdentifier>{f2e1822a-dad2-4476-a0bc-8304c145207a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="World\Components\Organization">
+      <UniqueIdentifier>{59c3a42e-54fe-49d5-8343-c96d3726b0d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="World\Components\Networked">
+      <UniqueIdentifier>{36540db3-6efb-4b23-8128-7cfaaac96ebe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Network">
+      <UniqueIdentifier>{960294a9-1ab3-41f6-af17-77ba3822558f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUI">
+      <UniqueIdentifier>{f1f7fc60-b897-419c-8296-2591bb77edd8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\Application">
+      <UniqueIdentifier>{528a716f-389e-4b0f-866d-74db94eabe52}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="GameMain.cpp" />
+    <ClCompile Include="Engine\Application\Application.cpp" />
+    <ClCompile Include="Engine\Application\Configuration.cpp" />
+    <ClCompile Include="Engine\Application\Filesystem.cpp" />
+    <ClCompile Include="Engine\Application\Platform.cpp" />
+    <ClCompile Include="Engine\Renderer\ShaderPipelineLoader.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Engine\Application\Platform.h" />
+    <ClInclude Include="Engine\Application\Application.h" />
+    <ClInclude Include="Engine\Application\Configuration.h" />
+    <ClInclude Include="Engine\Application\Filesystem.h" />
+    <ClInclude Include="Engine\Application\Folder.h" />
+    <ClInclude Include="Flecs\flecs.h" />
+    <ClInclude Include="Engine\Renderer\ShaderPipelineLoader.h" />
+  </ItemGroup>
+</Project>
